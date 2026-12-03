@@ -1,3 +1,7 @@
 DOMAIN-SUFFIX,oracle2.ogura.io
 DOMAIN-SUFFIX,oracle.ogura.io
 DST-PORT,53
+# Raft / Slock (走直连，不经代理节点)
+DOMAIN-SUFFIX,slock.ogura.io
+DOMAIN-SUFFIX,api-slock.ogura.io
+DOMAIN-SUFFIX,s3-slock.ogura.io
