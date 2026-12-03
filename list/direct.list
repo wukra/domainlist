@@ -5,3 +5,6 @@ DST-PORT,53
 DOMAIN-SUFFIX,slock.ogura.io
 DOMAIN-SUFFIX,api-slock.ogura.io
 DOMAIN-SUFFIX,s3-slock.ogura.io
+DOMAIN-SUFFIX,multica.ogura.io
+DOMAIN-SUFFIX,api-multica.ogura.io
+DOMAIN-SUFFIX,api.multica.ogura.io
